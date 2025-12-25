@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stayle.css">
+    <title>Menu Hamburguer</title>
+</head>
+<body>
+     <!-- Botão hambúrguer -->
+      <div class="background">
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+  </div>
+
+  <!-- Elementos dentro do menu -->
+  <nav class="menu" id="menu">
+    <a href="#home">🏠 Home</a>
+    <a href="#sobre">ℹ️ Sobre</a>
+    <a href="#servicos">💼 Serviços</a>
+    <a href="#contato">📞 Contato</a>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("active");
+    }
+  </script>
+
+
+
+</body>
+</html>
